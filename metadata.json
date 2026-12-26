@@ -1,0 +1,6 @@
+{
+  "name": "DirectDrop",
+  "description": "Private, zero-auth image uploader for personal use and AI chat sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
